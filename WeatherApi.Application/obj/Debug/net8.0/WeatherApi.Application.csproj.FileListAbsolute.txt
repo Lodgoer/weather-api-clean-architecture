@@ -1,0 +1,15 @@
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\bin\Debug\net8.0\WeatherApi.Application.deps.json
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\bin\Debug\net8.0\WeatherApi.Application.dll
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\bin\Debug\net8.0\WeatherApi.Application.pdb
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\bin\Debug\net8.0\WeatherApi.Domain.dll
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\bin\Debug\net8.0\WeatherApi.Domain.pdb
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\obj\Debug\net8.0\WeatherApi.Application.csproj.AssemblyReference.cache
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\obj\Debug\net8.0\WeatherApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\obj\Debug\net8.0\WeatherApi.Application.AssemblyInfoInputs.cache
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\obj\Debug\net8.0\WeatherApi.Application.AssemblyInfo.cs
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\obj\Debug\net8.0\WeatherApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\obj\Debug\net8.0\WeatherA.C83405C8.Up2Date
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\obj\Debug\net8.0\WeatherApi.Application.dll
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\obj\Debug\net8.0\refint\WeatherApi.Application.dll
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\obj\Debug\net8.0\WeatherApi.Application.pdb
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Application\obj\Debug\net8.0\ref\WeatherApi.Application.dll

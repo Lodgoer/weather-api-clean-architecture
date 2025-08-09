@@ -1,0 +1,11 @@
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\bin\Debug\net8.0\WeatherApi.Domain.deps.json
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\bin\Debug\net8.0\WeatherApi.Domain.dll
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\bin\Debug\net8.0\WeatherApi.Domain.pdb
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.AssemblyInfoInputs.cache
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.AssemblyInfo.cs
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.dll
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\obj\Debug\net8.0\refint\WeatherApi.Domain.dll
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.pdb
+C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\obj\Debug\net8.0\ref\WeatherApi.Domain.dll

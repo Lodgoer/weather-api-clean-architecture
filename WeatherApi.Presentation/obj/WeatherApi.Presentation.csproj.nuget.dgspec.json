@@ -1,0 +1,324 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Presentation\\WeatherApi.Presentation.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Application\\WeatherApi.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Application\\WeatherApi.Application.csproj",
+        "projectName": "WeatherApi.Application",
+        "projectPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Application\\WeatherApi.Application.csproj",
+        "packagesPath": "C:\\Users\\hmhos\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\hmhos\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Domain\\WeatherApi.Domain.csproj": {
+                "projectPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Domain\\WeatherApi.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.5.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Domain\\WeatherApi.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Domain\\WeatherApi.Domain.csproj",
+        "projectName": "WeatherApi.Domain",
+        "projectPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Domain\\WeatherApi.Domain.csproj",
+        "packagesPath": "C:\\Users\\hmhos\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\hmhos\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Inferastructure\\WeatherApi.Inferastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Inferastructure\\WeatherApi.Inferastructure.csproj",
+        "projectName": "WeatherApi.Inferastructure",
+        "projectPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Inferastructure\\WeatherApi.Inferastructure.csproj",
+        "packagesPath": "C:\\Users\\hmhos\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Inferastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\hmhos\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Application\\WeatherApi.Application.csproj": {
+                "projectPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Application\\WeatherApi.Application.csproj"
+              },
+              "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Domain\\WeatherApi.Domain.csproj": {
+                "projectPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Domain\\WeatherApi.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.5, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[9.0.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Presentation\\WeatherApi.Presentation.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Presentation\\WeatherApi.Presentation.csproj",
+        "projectName": "WeatherApi.Presentation",
+        "projectPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Presentation\\WeatherApi.Presentation.csproj",
+        "packagesPath": "C:\\Users\\hmhos\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Presentation\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\hmhos\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Inferastructure\\WeatherApi.Inferastructure.csproj": {
+                "projectPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Inferastructure\\WeatherApi.Inferastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.5.0, )"
+            },
+            "Swashbuckle.AspNetCore.Swagger": {
+              "target": "Package",
+              "version": "[8.1.1, )"
+            },
+            "Swashbuckle.AspNetCore.SwaggerGen": {
+              "target": "Package",
+              "version": "[8.1.1, )"
+            },
+            "Swashbuckle.AspNetCore.SwaggerUI": {
+              "target": "Package",
+              "version": "[8.1.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "poiaoxYSfgEhprjQdISXoYDWpUo5bKA7Z9rMvE0vRmU=",
+  "Source": "WeatherApi.Presentation",
+  "BasePath": "_content/WeatherApi.Presentation",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
