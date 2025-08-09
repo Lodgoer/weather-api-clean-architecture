@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "WeatherApi.Presentation.Controllers.WeatherController",
+    "Method": "GetWeatherInfo",
+    "RelativePath": "api/Weather/{cityName}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cityName",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
