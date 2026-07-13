@@ -12,7 +12,7 @@
           "Swashbuckle.AspNetCore.Swagger": "8.1.1",
           "Swashbuckle.AspNetCore.SwaggerGen": "8.1.1",
           "Swashbuckle.AspNetCore.SwaggerUI": "8.1.1",
-          "WeatherApi.Inferastructure": "1.0.0"
+          "WeatherApi.Infrastructure": "1.0.0"
         },
         "runtime": {
           "WeatherApi.Presentation.dll": {}
@@ -122,7 +122,7 @@
         },
         "runtime": {
           "WeatherApi.Application.dll": {
-            "assemblyVersion": "1.0.0",
+            "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
         }
@@ -130,12 +130,12 @@
       "WeatherApi.Domain/1.0.0": {
         "runtime": {
           "WeatherApi.Domain.dll": {
-            "assemblyVersion": "1.0.0",
+            "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
         }
       },
-      "WeatherApi.Inferastructure/1.0.0": {
+      "WeatherApi.Infrastructure/1.0.0": {
         "dependencies": {
           "Microsoft.Extensions.Configuration.Abstractions": "9.0.5",
           "Microsoft.Extensions.Options": "9.0.5",
@@ -143,8 +143,8 @@
           "WeatherApi.Domain": "1.0.0"
         },
         "runtime": {
-          "WeatherApi.Inferastructure.dll": {
-            "assemblyVersion": "1.0.0",
+          "WeatherApi.Infrastructure.dll": {
+            "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
         }
@@ -237,7 +237,7 @@
       "serviceable": false,
       "sha512": ""
     },
-    "WeatherApi.Inferastructure/1.0.0": {
+    "WeatherApi.Infrastructure/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

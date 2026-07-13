@@ -1,4 +1,4 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.11.35303.130
@@ -19,7 +19,7 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WeatherApi.Domain", "Weathe
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WeatherApi.Application", "WeatherApi.Application\WeatherApi.Application.csproj", "{B3BD1D76-D9B7-4351-9544-FBEED6E498AF}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WeatherApi.Inferastructure", "WeatherApi.Inferastructure\WeatherApi.Inferastructure.csproj", "{E4CAAFEF-DC4B-4597-B2DF-2C54B8657874}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WeatherApi.Infrastructure", "WeatherApi.Infrastructure\WeatherApi.Infrastructure.csproj", "{E4CAAFEF-DC4B-4597-B2DF-2C54B8657874}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WeatherApi.Presentation", "WeatherApi.Presentation\WeatherApi.Presentation.csproj", "{4B354A72-56F1-4D5A-99F6-75281B32C078}"
 EndProject

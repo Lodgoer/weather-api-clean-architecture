@@ -1,11 +1,13 @@
 using Microsoft.Extensions.DependencyInjection;
 using WeatherApi.Application.Interfaces;
 using WeatherApi.Application.Weather.Queries.GetWeatherInfo;
-using WeatherApi.Inferastructure.Services;
+using WeatherApi.Infrastructure.Services;
 using WeatherApi.Application;
 
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Configuration.AddUserSecrets<Program>();
 
 builder.Services.AddControllers();
 

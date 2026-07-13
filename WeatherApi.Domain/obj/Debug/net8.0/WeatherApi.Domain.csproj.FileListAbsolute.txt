@@ -9,3 +9,15 @@ C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\obj\Debug\net8.
 C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\obj\Debug\net8.0\refint\WeatherApi.Domain.dll
 C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.pdb
 C:\Users\Star\source\repos\WeatherApiWithClean\WeatherApi.Domain\obj\Debug\net8.0\ref\WeatherApi.Domain.dll
+C:\Users\Lenovo\source\repos\weather-api-clean-architecture\WeatherApi.Domain\bin\Debug\net8.0\WeatherApi.Domain.deps.json
+C:\Users\Lenovo\source\repos\weather-api-clean-architecture\WeatherApi.Domain\bin\Debug\net8.0\WeatherApi.Domain.dll
+C:\Users\Lenovo\source\repos\weather-api-clean-architecture\WeatherApi.Domain\bin\Debug\net8.0\WeatherApi.Domain.pdb
+C:\Users\Lenovo\source\repos\weather-api-clean-architecture\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\weather-api-clean-architecture\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\weather-api-clean-architecture\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\weather-api-clean-architecture\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\weather-api-clean-architecture\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.sourcelink.json
+C:\Users\Lenovo\source\repos\weather-api-clean-architecture\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.dll
+C:\Users\Lenovo\source\repos\weather-api-clean-architecture\WeatherApi.Domain\obj\Debug\net8.0\refint\WeatherApi.Domain.dll
+C:\Users\Lenovo\source\repos\weather-api-clean-architecture\WeatherApi.Domain\obj\Debug\net8.0\WeatherApi.Domain.pdb
+C:\Users\Lenovo\source\repos\weather-api-clean-architecture\WeatherApi.Domain\obj\Debug\net8.0\ref\WeatherApi.Domain.dll

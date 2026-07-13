@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "IEJNHqTnH0w=",
+  "dgSpecHash": "GaI2UJul+Gg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Application\\WeatherApi.Application.csproj",
+  "projectFilePath": "C:\\Users\\Lenovo\\source\\repos\\weather-api-clean-architecture\\WeatherApi.Application\\WeatherApi.Application.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\hmhos\\.nuget\\packages\\mediatr\\12.5.0\\mediatr.12.5.0.nupkg.sha512",
-    "C:\\Users\\hmhos\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
-    "C:\\Users\\hmhos\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+    "C:\\Users\\Lenovo\\.nuget\\packages\\mediatr\\12.5.0\\mediatr.12.5.0.nupkg.sha512",
+    "C:\\Users\\Lenovo\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\Lenovo\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
   ],
   "logs": []
 }

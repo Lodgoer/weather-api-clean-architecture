@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("e4eb1291-fc1b-4bce-9079-fb14bfc74c6f")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("WeatherApi.Presentation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+60760457661db1ee6fa7172b501c6588a4ff7393")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6c4c0cf99e9a61731f8a6106dad093dbfcac696a")]
 [assembly: System.Reflection.AssemblyProductAttribute("WeatherApi.Presentation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WeatherApi.Presentation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

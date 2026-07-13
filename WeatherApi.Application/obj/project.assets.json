@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net8.0": {
       "MediatR/12.5.0": {
@@ -137,23 +137,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\hmhos\\.nuget\\packages\\": {},
+    "C:\\Users\\Lenovo\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Application\\WeatherApi.Application.csproj",
+      "projectUniqueName": "C:\\Users\\Lenovo\\source\\repos\\weather-api-clean-architecture\\WeatherApi.Application\\WeatherApi.Application.csproj",
       "projectName": "WeatherApi.Application",
-      "projectPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Application\\WeatherApi.Application.csproj",
-      "packagesPath": "C:\\Users\\hmhos\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Application\\obj\\",
+      "projectPath": "C:\\Users\\Lenovo\\source\\repos\\weather-api-clean-architecture\\WeatherApi.Application\\WeatherApi.Application.csproj",
+      "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Lenovo\\source\\repos\\weather-api-clean-architecture\\WeatherApi.Application\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\hmhos\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Lenovo\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -167,10 +167,11 @@
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Domain\\WeatherApi.Domain.csproj": {
-              "projectPath": "C:\\Users\\hmhos\\OneDrive\\Desktop\\GetWeatherApi\\WeatherApi.Domain\\WeatherApi.Domain.csproj"
+            "C:\\Users\\Lenovo\\source\\repos\\weather-api-clean-architecture\\WeatherApi.Domain\\WeatherApi.Domain.csproj": {
+              "projectPath": "C:\\Users\\Lenovo\\source\\repos\\weather-api-clean-architecture\\WeatherApi.Domain\\WeatherApi.Domain.csproj"
             }
           }
         }
@@ -185,10 +186,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.200"
+      "SdkAnalysisLevel": "10.0.300"
     },
     "frameworks": {
       "net8.0": {
+        "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
           "MediatR": {
@@ -212,7 +214,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
