@@ -3,7 +3,7 @@ using WeatherApi.Application.Interfaces;
 using WeatherApi.Application.Weather.Queries.GetWeatherInfo;
 using WeatherApi.Infrastructure.Services;
 using WeatherApi.Application;
-
+using WeatherApi.Presentation.Middleware;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -27,6 +27,8 @@ builder.Services.AddHttpClient<IWeatherService, WeatherService>();
 
 
 var app = builder.Build();
+
+app.UseMiddleware<ExceptionMiddleware>();
 
 if (app.Environment.IsDevelopment())
 {

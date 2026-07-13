@@ -1,9 +1,10 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using MediatR;
+using WeatherApi.Application.Exceptions;
 using WeatherApi.Application.Interfaces;
 
 namespace WeatherApi.Application.Weather.Queries.GetWeatherInfo;
@@ -22,7 +23,7 @@ public class GetWeatherInfoHandler : IRequestHandler<GetWeatherInfoQuery,GetWeat
         var weatherInfo = await weatherService.GetWeatherInfoAsync(request.CityName);
 
         if (weatherInfo == null)
-            throw new Exception("Weather info is null!");
+            throw new WeatherNotFoundException(request.CityName);
 
         
 
