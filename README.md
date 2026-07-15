@@ -93,13 +93,6 @@ WeatherApi.Application/      # CQRS queries/handlers, interfaces, validation, ex
 WeatherApi.Infrastructure/   # OpenWeatherMap integration, external API models
 WeatherApi.Presentation/     # Controllers, middleware, DI wiring, Swagger
 
-## Roadmap
-
-- [ ] Unit and integration tests (xUnit, Moq/NSubstitute, WebApplicationFactory)
-- [ ] Resilience with Polly (retry/circuit breaker for the external API call)
-- [ ] Response caching to reduce redundant upstream calls
-- [ ] CI pipeline via GitHub Actions
-
 ## License
 
 See [LICENSE](LICENSE) for details.
